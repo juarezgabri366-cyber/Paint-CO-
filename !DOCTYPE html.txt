@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paint-CO | José's Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to Paint-CO</h1>
+    <p>Where figurines, stories, and imagination come to life</p>
+  </header>
+  <section>
+    <h2>About Us</h2>
+    <p>Founded by José Gabriel Juarez Cobar, Paint-CO is a creative hub for storytelling and figurine design.</p>
+  </section>
+  <section>
+    <h2>Our Work</h2>
+    <ul>
+      <li>Custom Figurines</li>
+      <li>Original Stories</li>
+      <li>Creative Merchandise</li>
+    </ul>
+  </section>
+  <footer>
+    <p>© 2025 Paint-CO. All rights reserved.</p>
+  </footer>
+</body>
+</html>
